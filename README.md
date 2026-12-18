@@ -89,10 +89,10 @@ The following tests should be conducted to verify the application's functionalit
 
 ### 8. Student Details
 
-**Full Name:** Kimeu mwende
+**Full Name:** Paul kimeu
 
 
-**Registration Number:** [Enter Registration Number]
+**Registration Number:** ABMI/01673/2023
 
 **Project Title:** AgriTrack – Agricultural Records Management System
 
